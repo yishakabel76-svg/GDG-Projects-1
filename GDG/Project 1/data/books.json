@@ -1,0 +1,47 @@
+[
+    {
+        "book_id": "B001",
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "category": "Programming",
+        "year": 2023,
+        "copies": 5,
+        "available_copies": 4
+    },
+    {
+        "book_id": "B002",
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "category": "Programming",
+        "year": 2008,
+        "copies": 3,
+        "available_copies": 3
+    },
+    {
+        "book_id": "B003",
+        "title": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "category": "Computer Science",
+        "year": 2022,
+        "copies": 4,
+        "available_copies": 2
+    },
+    {
+        "book_id": "B004",
+        "title": "The Psychology of Money",
+        "author": "Morgan Housel",
+        "category": "Finance",
+        "year": 2020,
+        "copies": 2,
+        "available_copies": 2
+    },
+    {
+        "book_id": "B006",
+        "title": "Animal Farm",
+        "author": "George Orwel",
+        "category": "Fiction",
+        "year": 1984,
+        "copies": 5,
+        "available_copies": 5
+    }
+]
